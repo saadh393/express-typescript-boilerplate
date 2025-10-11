@@ -1,19 +1,23 @@
 {
-  "name": "auth-service",
+  "name": "express-typescript-boilerplate",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon --watch 'src/**/*.ts' --exec 'ts-node' src/index.ts",
-    "build": "tsc",
-    "start": "node dist/index.js",
+    "dev": "node init && nodemon --watch 'src/**/*.ts' --exec 'ts-node' src/index.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/index.js",
     "lint": "eslint . --ext .ts",
     "lint:fix": "eslint . --ext .ts --fix",
     "format": "prettier --write ."
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "keywords": [
+    "express",
+    "typescript",
+    "nodejs"
+  ],
+  "author": "Saad Hasan",
+  "license": "MIT",
+  "description": "A scalable, linted, and production-ready Express.js boilerplate built with TypeScript. Designed to bootstrap your dream projects quickly \u2014 with sensible defaults, clear structure, and modern developer tooling.",
   "devDependencies": {
     "@eslint/js": "^9.37.0",
     "@tsconfig/node20": "^20.1.6",
